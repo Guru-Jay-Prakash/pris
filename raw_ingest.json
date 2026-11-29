@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-11-28",
+ "fetchedAt": "2026-11-29",
  "sources": [
   {
    "id": "the",
@@ -334,8 +334,7 @@
    "pd": "2026-11-28",
    "url": "https://www.jobs.ac.uk/job/DTS999/research-fellow-in-mapping-habits-qualitative",
    "dv": [
-    "deadline.year",
-    "postedDate.firstSeenByPRIS"
+    "deadline.year"
    ]
   },
   {
@@ -470,19 +469,6 @@
   },
   {
    "s": "eth",
-   "t": "RobotX Postdoctoral Fellowship 100%, Zurich, fixed-term 05.10.2026 | Center for Robotics",
-   "u": "ETH Zurich",
-   "dp": null,
-   "c": "Switzerland",
-   "ct": "Zurich",
-   "sal": null,
-   "dl": null,
-   "pd": "2026-10-06",
-   "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_58u057ys6BxuEciK5P",
-   "dv": []
-  },
-  {
-   "s": "eth",
    "t": "Postdoctoral Researcher: Experimental Fracture Mechanics of Soft Materials 100%, Zurich, fixed-term 23.09.2026 | Institute for Building Materials (IfB)",
    "u": "ETH Zurich",
    "dp": null,
@@ -531,9 +517,7 @@
    "dl": null,
    "pd": "2026-11-28",
    "url": "https://careers.tudelft.nl/job/Delft-Postdoc-Combinatorics-2628-CD/1378706057/",
-   "dv": [
-    "postedDate.firstSeenByPRIS"
-   ]
+   "dv": []
   },
   {
    "s": "tudelft",
