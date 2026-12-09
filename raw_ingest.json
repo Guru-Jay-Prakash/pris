@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-08",
+ "fetchedAt": "2026-12-09",
  "sources": [
   {
    "id": "the",
@@ -246,45 +246,45 @@
   },
   {
    "s": "the",
-   "t": "Research Fellow - Digital Learning Developer – GLOW-CARE",
+   "t": "Postdoctoral Researcher –SFQ Electronics for Superconducting Autonomous Quantum Processor",
    "u": null,
-   "dp": null,
-   "c": null,
-   "ct": null,
-   "sal": "£25,131 to £26,611 per annum pro rata (0.6 FTE) UNIV",
-   "dl": null,
-   "pd": "2026-12-08",
-   "url": "https://www.timeshighereducation.com/unijobs/listing/418443/research-fellow-digital-learning-developer-glow-care/?LinkSource=PremiumListing",
-   "dv": [
-    "postedDate.firstSeenByPRIS"
-   ]
-  },
-  {
-   "s": "the",
-   "t": "Postdoctoral Research Associate in Protein Biochemistry",
-   "u": null,
-   "dp": null,
-   "c": null,
-   "ct": null,
-   "sal": "£39,560 - £46,970 per annum DURHAM UNIVERSITY In thi",
-   "dl": null,
-   "pd": "2026-12-08",
-   "url": "https://www.timeshighereducation.com/unijobs/listing/418414/postdoctoral-research-associate-in-protein-biochemistry/?LinkSource=PremiumListing",
-   "dv": [
-    "postedDate.firstSeenByPRIS"
-   ]
-  },
-  {
-   "s": "the",
-   "t": "Post Doctoral Research Associate, Department Mathematical Sciences",
-   "u": "Post Doctoral Research Associate, Department Mathematical Sciences",
    "dp": null,
    "c": null,
    "ct": null,
    "sal": null,
    "dl": null,
-   "pd": "2026-12-08",
-   "url": "https://www.timeshighereducation.com/unijobs/listing/418416/post-doctoral-research-associate-department-mathematical-sciences/?LinkSource=PremiumListing",
+   "pd": "2026-12-09",
+   "url": "https://www.timeshighereducation.com/unijobs/listing/418507/postdoctoral-researcher-sfq-electronics-for-superconducting-autonomous-quantum-processor/?LinkSource=PremiumListing",
+   "dv": [
+    "postedDate.firstSeenByPRIS"
+   ]
+  },
+  {
+   "s": "the",
+   "t": "Postdoctoral Researcher in Autonomous Superconducting Quantum Processors",
+   "u": null,
+   "dp": null,
+   "c": null,
+   "ct": null,
+   "sal": null,
+   "dl": null,
+   "pd": "2026-12-09",
+   "url": "https://www.timeshighereducation.com/unijobs/listing/418506/postdoctoral-researcher-in-autonomous-superconducting-quantum-processors/?LinkSource=PremiumListing",
+   "dv": [
+    "postedDate.firstSeenByPRIS"
+   ]
+  },
+  {
+   "s": "jobsacuk",
+   "t": "Senior Research Associate in Structural Materials",
+   "u": null,
+   "dp": null,
+   "c": null,
+   "ct": null,
+   "sal": "£45,641 to £51,258 per annum, Grade: J/Pathway 2 Date Placed:",
+   "dl": null,
+   "pd": "2026-12-09",
+   "url": "https://www.jobs.ac.uk/job/DTX442/senior-research-associate-in-structural-materials",
    "dv": [
     "postedDate.firstSeenByPRIS"
    ]
@@ -322,7 +322,7 @@
    "dp": null,
    "c": null,
    "ct": null,
-   "sal": "£50,733 to £59,484 Date Placed: 02 Dec",
+   "sal": "£50,733 to £59,484 per annum Date Placed: 02 Dec",
    "dl": null,
    "pd": "2026-12-02",
    "url": "https://www.jobs.ac.uk/job/DTV101/research-associate-in-motile-vesicle-engineering-for-mitochondrial-matrix-delivery",
@@ -330,16 +330,33 @@
   },
   {
    "s": "jobsacuk",
-   "t": "Research Fellow 1 - CSN0W2",
+   "t": "Research Fellow in Machine Learning for Railway Systems",
    "u": null,
    "dp": null,
    "c": null,
    "ct": null,
-   "sal": "£39,560 Grade 7 Date Placed: 03 Dec",
+   "sal": "£44,861 to £55,099 Date Placed: 08 Dec",
    "dl": null,
-   "pd": "2026-12-04",
-   "url": "https://www.jobs.ac.uk/job/DTV710/research-fellow-1-csn0w2",
-   "dv": []
+   "pd": "2026-12-09",
+   "url": "https://www.jobs.ac.uk/job/DTX229/research-fellow-in-machine-learning-for-railway-systems",
+   "dv": [
+    "postedDate.firstSeenByPRIS"
+   ]
+  },
+  {
+   "s": "jobsacuk",
+   "t": "Research Associate: Making an Impact",
+   "u": null,
+   "dp": null,
+   "c": null,
+   "ct": null,
+   "sal": "£39,560 to £48,337 Date Placed: 09 Dec",
+   "dl": null,
+   "pd": "2026-12-09",
+   "url": "https://www.jobs.ac.uk/job/DTX474/research-associate-making-an-impact",
+   "dv": [
+    "postedDate.firstSeenByPRIS"
+   ]
   },
   {
    "s": "jobsacuk",
@@ -421,6 +438,21 @@
   },
   {
    "s": "jobsacuk",
+   "t": "Research Fellow in Cell and Developmental Biology",
+   "u": null,
+   "dp": null,
+   "c": null,
+   "ct": null,
+   "sal": "£39,560 to £41,885 per annum Date Placed: 04 Nov",
+   "dl": null,
+   "pd": "2026-12-09",
+   "url": "https://www.jobs.ac.uk/job/DTN542/research-fellow-in-cell-and-developmental-biology",
+   "dv": [
+    "postedDate.firstSeenByPRIS"
+   ]
+  },
+  {
+   "s": "jobsacuk",
    "t": "Postdoctoral Research Associate/Postdoctoral Research Fellow",
    "u": null,
    "dp": null,
@@ -491,10 +523,10 @@
    "dp": null,
    "c": null,
    "ct": null,
-   "sal": "£39,187 to £52,790 per annum. Date Placed: 20 Nov",
+   "sal": "£39,560 to £46,970 Date Placed: 30 Nov",
    "dl": null,
-   "pd": "2026-12-02",
-   "url": "https://www.jobs.ac.uk/job/DTS472/postdoctoral-research-associate",
+   "pd": "2026-12-08",
+   "url": "https://www.jobs.ac.uk/job/DTT875/postdoctoral-research-associate",
    "dv": []
   },
   {
@@ -504,10 +536,23 @@
    "dp": null,
    "c": null,
    "ct": null,
-   "sal": "£41,885 to £49,798 per annum (Grade 7) Date Placed: 20 Nov",
+   "sal": "£40,178 to £46,082 per annum Date Placed: 30 Nov",
    "dl": null,
    "pd": "2026-12-08",
-   "url": "https://www.jobs.ac.uk/job/DTS590/postdoctoral-research-associate",
+   "url": "https://www.jobs.ac.uk/job/DTU013/postdoctoral-research-associate",
+   "dv": []
+  },
+  {
+   "s": "jobsacuk",
+   "t": "Postdoctoral Research Fellow",
+   "u": null,
+   "dp": null,
+   "c": null,
+   "ct": null,
+   "sal": "£44,352 (The starting salary will be from £44,352 on Grade F,",
+   "dl": null,
+   "pd": "2026-12-09",
+   "url": "https://www.jobs.ac.uk/job/DTX002/postdoctoral-research-fellow",
    "dv": [
     "postedDate.firstSeenByPRIS"
    ]
@@ -532,25 +577,10 @@
    "dp": null,
    "c": null,
    "ct": null,
-   "sal": "£39,560 to £46,970 Date Placed: 30 Nov",
+   "sal": "£39,187 to £47,550 per annum Date Placed: 08 Dec",
    "dl": null,
-   "pd": "2026-12-08",
-   "url": "https://www.jobs.ac.uk/job/DTT875/postdoctoral-research-associate",
-   "dv": [
-    "postedDate.firstSeenByPRIS"
-   ]
-  },
-  {
-   "s": "jobsacuk",
-   "t": "Postdoctoral Research Associate",
-   "u": null,
-   "dp": null,
-   "c": null,
-   "ct": null,
-   "sal": "£40,178 to £46,082 per annum Date Placed: 30 Nov",
-   "dl": null,
-   "pd": "2026-12-08",
-   "url": "https://www.jobs.ac.uk/job/DTU013/postdoctoral-research-associate",
+   "pd": "2026-12-09",
+   "url": "https://www.jobs.ac.uk/job/DTX184/postdoctoral-research-associate",
    "dv": [
     "postedDate.firstSeenByPRIS"
    ]
@@ -566,49 +596,19 @@
    "dl": null,
    "pd": "2026-12-08",
    "url": "https://www.jobs.ac.uk/job/DTU092/postdoctoral-research-associate",
-   "dv": [
-    "postedDate.firstSeenByPRIS"
-   ]
-  },
-  {
-   "s": "jobsacuk",
-   "t": "Postdoctoral Research Associate",
-   "u": null,
-   "dp": null,
-   "c": null,
-   "ct": null,
-   "sal": "£35,302 to £40,704 on grade E, depending on knowledge, skills",
-   "dl": null,
-   "pd": "2026-12-01",
-   "url": "https://www.jobs.ac.uk/job/DTK344/postdoctoral-research-associate",
    "dv": []
   },
   {
    "s": "jobsacuk",
-   "t": "Postdoctoral Research Associate",
+   "t": "Postdoctoral Molecular Epidemiologist",
    "u": null,
    "dp": null,
    "c": null,
    "ct": null,
-   "sal": "£41,885 to £49,798 (Grade 7) Date Placed: 30 Nov",
+   "sal": "£40,178 to £48,700 per annum (including Oxford Weighting Allow",
    "dl": null,
-   "pd": "2026-12-08",
-   "url": "https://www.jobs.ac.uk/job/DTU066/postdoctoral-research-associate",
-   "dv": [
-    "postedDate.firstSeenByPRIS"
-   ]
-  },
-  {
-   "s": "jobsacuk",
-   "t": "Postdoctoral Research Associate",
-   "u": null,
-   "dp": null,
-   "c": null,
-   "ct": null,
-   "sal": "£45,174 to £52,790 per annum. Date Placed: 02 Dec",
-   "dl": null,
-   "pd": "2026-12-08",
-   "url": "https://www.jobs.ac.uk/job/DTU062/postdoctoral-research-associate",
+   "pd": "2026-12-09",
+   "url": "https://www.jobs.ac.uk/job/DTW983/postdoctoral-molecular-epidemiologist",
    "dv": [
     "postedDate.firstSeenByPRIS"
    ]
@@ -624,21 +624,6 @@
    "dl": null,
    "pd": "2026-12-08",
    "url": "https://www.jobs.ac.uk/job/DTU179/postdoctoral-research-associate",
-   "dv": [
-    "postedDate.firstSeenByPRIS"
-   ]
-  },
-  {
-   "s": "jobsacuk",
-   "t": "ESRC Postdoctoral Fellowships",
-   "u": null,
-   "dp": null,
-   "c": null,
-   "ct": null,
-   "sal": null,
-   "dl": null,
-   "pd": "2026-12-01",
-   "url": "https://www.jobs.ac.uk/job/DTK841/esrc-postdoctoral-fellowships",
    "dv": []
   },
   {
@@ -648,13 +633,11 @@
    "dp": null,
    "c": null,
    "ct": null,
-   "sal": "£41,885 to £49,798 per annum, pro-rata if part-time (Grade 7)",
+   "sal": "£45,174 to £52,790 per annum. Date Placed: 02 Dec",
    "dl": null,
    "pd": "2026-12-08",
-   "url": "https://www.jobs.ac.uk/job/DTU581/postdoctoral-research-associate",
-   "dv": [
-    "postedDate.firstSeenByPRIS"
-   ]
+   "url": "https://www.jobs.ac.uk/job/DTU062/postdoctoral-research-associate",
+   "dv": []
   },
   {
    "s": "jobsacuk",
@@ -676,13 +659,54 @@
    "dp": null,
    "c": null,
    "ct": null,
-   "sal": "£39,187 to £45,174 per annum. Date Placed: 01 Dec",
+   "sal": "£35,302 to £40,704 on grade E, depending on knowledge, skills",
    "dl": null,
-   "pd": "2026-12-08",
-   "url": "https://www.jobs.ac.uk/job/DTU568/postdoctoral-research-associate",
+   "pd": "2026-12-01",
+   "url": "https://www.jobs.ac.uk/job/DTK344/postdoctoral-research-associate",
+   "dv": []
+  },
+  {
+   "s": "jobsacuk",
+   "t": "Postdoctoral Quantitative Researcher",
+   "u": null,
+   "dp": null,
+   "c": null,
+   "ct": null,
+   "sal": "£40,178 to £48,700 per annum (pro-rata): Research Grade 7 Date",
+   "dl": null,
+   "pd": "2026-12-09",
+   "url": "https://www.jobs.ac.uk/job/DTX194/postdoctoral-quantitative-researcher",
    "dv": [
     "postedDate.firstSeenByPRIS"
    ]
+  },
+  {
+   "s": "jobsacuk",
+   "t": "Postdoctoral Research Associate",
+   "u": null,
+   "dp": null,
+   "c": null,
+   "ct": null,
+   "sal": "£40,178 to £48,700 p.a: Researcher Grade 7 Date Placed: 08 Dec",
+   "dl": null,
+   "pd": "2026-12-09",
+   "url": "https://www.jobs.ac.uk/job/DTX201/postdoctoral-research-associate",
+   "dv": [
+    "postedDate.firstSeenByPRIS"
+   ]
+  },
+  {
+   "s": "jobsacuk",
+   "t": "ESRC Postdoctoral Fellowships",
+   "u": null,
+   "dp": null,
+   "c": null,
+   "ct": null,
+   "sal": null,
+   "dl": null,
+   "pd": "2026-12-01",
+   "url": "https://www.jobs.ac.uk/job/DTK841/esrc-postdoctoral-fellowships",
+   "dv": []
   },
   {
    "s": "jobsacuk",
@@ -708,9 +732,33 @@
    "dl": null,
    "pd": "2026-12-08",
    "url": "https://www.jobs.ac.uk/job/DTU622/postdoctoral-research-assistant",
-   "dv": [
-    "postedDate.firstSeenByPRIS"
-   ]
+   "dv": []
+  },
+  {
+   "s": "jobsacuk",
+   "t": "Postdoctoral Research Associate",
+   "u": null,
+   "dp": null,
+   "c": null,
+   "ct": null,
+   "sal": "£39,187 to £45,174 per annum. Date Placed: 01 Dec",
+   "dl": null,
+   "pd": "2026-12-08",
+   "url": "https://www.jobs.ac.uk/job/DTU568/postdoctoral-research-associate",
+   "dv": []
+  },
+  {
+   "s": "jobsacuk",
+   "t": "Postdoctoral Research Associate",
+   "u": null,
+   "dp": null,
+   "c": null,
+   "ct": null,
+   "sal": "£35,302 (The starting salary will be from £35,302 on Grade E,",
+   "dl": null,
+   "pd": "2026-12-08",
+   "url": "https://www.jobs.ac.uk/job/DTV085/postdoctoral-research-associate",
+   "dv": []
   },
   {
    "s": "jobsacuk",
@@ -726,31 +774,31 @@
    "dv": []
   },
   {
-   "s": "jobsacuk",
-   "t": "Postdoctoral Research Associate",
-   "u": null,
+   "s": "eth",
+   "t": "Postdoctoral Researcher in High-Resolution Mass Spectrometry & Environmental Biogeochemistry 100%, Zurich, fixed-term 09.12.2026 | Institute of Environmental Geochemistry (IEG)",
+   "u": "ETH Zurich",
    "dp": null,
-   "c": null,
-   "ct": null,
-   "sal": "£41,885 to £49,798 per annum. UE07. Date Placed: 01 Dec",
+   "c": "Switzerland",
+   "ct": "Zurich",
+   "sal": null,
    "dl": null,
-   "pd": "2026-12-08",
-   "url": "https://www.jobs.ac.uk/job/DTU887/postdoctoral-research-associate",
+   "pd": "2026-12-09",
+   "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_X2ctRh0G9TiYKrmm2y",
    "dv": [
     "postedDate.firstSeenByPRIS"
    ]
   },
   {
-   "s": "jobsacuk",
-   "t": "Postdoctoral Research Associate",
-   "u": null,
+   "s": "eth",
+   "t": "Postdoctoral Researcher in Computational Biology and Animal Genomics 100%, Zurich, fixed-term 08.12.2026 | Animal Genomics Group",
+   "u": "ETH Zurich",
    "dp": null,
-   "c": null,
-   "ct": null,
-   "sal": "£35,302 (The starting salary will be from £35,302 on Grade E,",
+   "c": "Switzerland",
+   "ct": "Zurich",
+   "sal": null,
    "dl": null,
-   "pd": "2026-12-08",
-   "url": "https://www.jobs.ac.uk/job/DTV085/postdoctoral-research-associate",
+   "pd": "2026-12-09",
+   "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_co1lTMgtwgPylShI0e",
    "dv": [
     "postedDate.firstSeenByPRIS"
    ]
@@ -1027,6 +1075,21 @@
    "pd": "2026-12-01",
    "url": "https://civmin.utoronto.ca/wp-content/uploads/2026/11/20261130_IIB-PDF-Position_Building-Chiller-Plant_Ver2-2.pdf",
    "dv": []
+  },
+  {
+   "s": "toronto",
+   "t": "Postdoctoral Fellow",
+   "u": "University of Toronto",
+   "dp": "Civil & Mineral Engineering",
+   "c": "Canada",
+   "ct": "Toronto",
+   "sal": null,
+   "dl": null,
+   "pd": "2026-12-09",
+   "url": "https://civmin.utoronto.ca/wp-content/uploads/2026/12/20261207_IIS-PDF-Position_Manufacturing-AI_Ver1.pdf",
+   "dv": [
+    "postedDate.firstSeenByPRIS"
+   ]
   },
   {
    "s": "eritokyo",
